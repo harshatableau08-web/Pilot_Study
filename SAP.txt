@@ -1,0 +1,44 @@
+ title 
+Introduction
+Study objectives and endpoints
+Primary objective(s)
+Secondary objective(s)
+Statisticalmethods
+Data analysis general information
+General definitions
+ Visit windows
+Multiple assessments within visit windows
+Issues resolved in the analysis datasets
+ Analysis sets
+Subgroups of interest
+ Subject disposition, demographics and other baseline characteristics
+ Subject disposition
+Background and demographic characteristics
+ Medical history
+ Treatments (study treatment, rescue medication, concomitant therapies, compliance)
+Exposure to study treatment / compliance / time at risk for AE
+Prior, concomitant and post therapies
+Analysis of the primary objective
+ Analysis ofthe key secondary objective
+ Analysis of secondary objectives
+Secondary endpoint
+Statistical hypothesis, model, and method of analysis
+SafetyAnalyses
+Treatment exposure
+ Adverse events (AEs) Deaths
+ Laboratory data
+ ECG and echocardiographic data
+Vital signs
+Ophthalmology Examination
+Neurophysiological Examination
+questionnaire
+Neurologic examination questionnaire
+Acceptability and palatability questionnaire
+Pharmacokinetic endpoints
+ Accumulation ratio
+ Age and weight dependency
+Comparison of dosing methods
+PD and PK/PD analyses
+ Subject-reported outcomes
+Interim analysis
+Sample size calculation
