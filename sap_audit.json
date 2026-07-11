@@ -1,0 +1,768 @@
+{
+  "fingerprint": "f0e714853bf27a9db24180624c8dd9c33a65b0753bc218c54bb5b30bd52a155d",
+  "meta": {
+    "protocol_name": "Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer\u2019s Disease \u2014 Protocol H2Q-MC-LZZT(c)",
+    "study_id": "H2Q-MC-LZZT(c)",
+    "n_protocol_sections": 75,
+    "n_headers": 43,
+    "n_applicable": 36
+  },
+  "sections": [
+    {
+      "header": "Introduction",
+      "applicable": true,
+      "source_refs": "Section 1 (pp. 5\u20136)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 1 \u2014 Introduction (pp. 5\u20136)]\n\n1 Introduction\n\nThe M1 muscarinic-cholinergic receptor is 1 of 5 characterized muscarinic-cholinergic\nreceptor subtypes (Fisher and Barak 1994). M1 receptors in the cerebral cortex and\nhippocampus are, for the most part, preserved in Alzheimer\u2019s disease (AD), while the\npresynaptic neurons projecting to these receptors from the nucleus basalis of Meynert\ndegenerate (Bierer et al. 1995). The presynaptic loss of cholinergic neurons has been\ncorrelated to the antimortum cognitive impairment in AD patients, prompting speculation\nthat replacement therapy with cholinomimetics will alleviate the cognitive dysfunction of\nthe disorder (Fisher and Barak 1994).\nsubtype (in transfected cells), and substantially less or no affinity for other muscarinic\nsubtypes. Positron emission tomography (PET) studies of 11C-labeled xanomeline in\ncynomolgus monkeys have suggested that the compound crosses the blood-brain barrier\nand preferentially binds the striatum and neocortex.\nClinical development of an oral formulation of xanomeline for the indication of mild and\nmoderate AD was initiated approximately 4 years ago. A large-scale study of safety and\nefficacy provided evidence that an oral dosing regimen of 75 mg three times daily (TID)\nmay be associated with enhanced cognition and improved clinical global impression,\nrelative to placebo. As well, a dramatic reduction in psychosis, agitation, and other\nproblematic behaviors, which often complicate the course of the disease, was\ndocumented. However, the discontinuation rate associated with this oral dosing regimen\nwas 58.6%, and alternative clinical strategies have been sought to improve tolerance for\nthe compound.\nTo that end, development of a Transdermal Therapeutic System (TTS) has been initiated.\nRelative to the oral formulation, the transdermal formulation eliminates high\nconcentrations of xanomeline in the gastrointestinal (GI) tract and presystemic (first-\npass) metabolism. Three transdermal delivery systems, hereafter referred to as the\nformulation E have been manufactured by Lohman Therapy Systems GmbH of\nAndernach Germany. TTS Formulation A is 27 mg xanomeline freebase in a 25-cm2\nmatrix. TTS Formulation B is 57.6 mg xanomeline freebase in a 40-cm2 matrix.\nFormulation E has been produced in 2 patch sizes: 1) 54 mg xanomeline freebase with\n0.06 mg Vitamin E USP in a 50-cm2 matrix and 2) 27 mg xanomeline freebase with 0.03\nmg Vitamin E USP in a 25-cm2 matrix. For a detailed description of the composition of\nthese formulations please refer to Part II, Section 14 of the Xanomeline (LY246708)\nClinical Investigator\u2019s Brochure. For characterization of the safety, tolerance, and\npharmacokinetics of xanomeline TTS Formulations A, B, and E, please refer to Part II,\nSections 7, 8, and 10 of the Xanomeline (LY246708) Clinical Investigator\u2019s Brochure.\nFormulation E will be studied in this protocol, H2Q-MC-LZZT(c).",
+      "mapped": [
+        {
+          "section": "1",
+          "title": "Introduction",
+          "pages": [
+            5,
+            6
+          ],
+          "score": 0.8925
+        }
+      ]
+    },
+    {
+      "header": "Study objectives and endpoints",
+      "applicable": true,
+      "source_refs": "Section 2 (p. 7)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 2 \u2014 Objectives (p. 7)]\n\n2.1 Primary Objectives\nThe primary objectives of this study are\nTo determine if there is a statistically significant relationship (overall\nType 1 error rate, \u03b1=.05) between the change in both ADAS-Cog (see\nAttachment LZZT.2) and CIBIC+ (see Attachment LZZT.3) scores, and\ndrug dose (0, 50 cm2 [54 mg], and 75 cm2 [81 mg]).\n\u2022 To document the safety profile of the xanomeline TTS.\n\n2.2 Secondary Objectives\nThe secondary objectives of this study are\nTo assess the dose-dependent improvement in behavior. Improved scores\non the Revised Neuropsychiatric Inventory (NPI-X) will indicate\nimprovement in these areas (see Attachment LZZT.4).\nTo assess the dose-dependent improvements in activities of daily living.\nImproved scores on the Disability Assessment for Dementia (DAD) will\nindicate improvement in these areas (see Attachment LZZT.5).\nTo assess the dose-dependent improvements in an extended assessment of\ncognition that integrates attention/concentration tasks. The Alzheimer\u2019s\nDisease Assessment Scale-14 item Cognitive Subscale, hereafter referred\nto as ADAS-Cog (14), will be used for this assessment (see Attachment\nLZZT.2).\nTo assess the treatment response as a function of Apo E genotype.",
+      "mapped": [
+        {
+          "section": "2",
+          "title": "Objectives",
+          "pages": [
+            7,
+            7
+          ],
+          "score": 0.5775
+        }
+      ]
+    },
+    {
+      "header": "Primary objective(s)",
+      "applicable": true,
+      "source_refs": "Section 2.1 (p. 7)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 2.1 \u2014 Primary Objectives (p. 7)]\n\n2.1 Primary Objectives\n\nThe primary objectives of this study are\nTo determine if there is a statistically significant relationship (overall\nType 1 error rate, \u03b1=.05) between the change in both ADAS-Cog (see\nAttachment LZZT.2) and CIBIC+ (see Attachment LZZT.3) scores, and\ndrug dose (0, 50 cm2 [54 mg], and 75 cm2 [81 mg]).\n\u2022 To document the safety profile of the xanomeline TTS.",
+      "mapped": [
+        {
+          "section": "2.1",
+          "title": "Primary Objectives",
+          "pages": [
+            7,
+            7
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Secondary objective(s)",
+      "applicable": true,
+      "source_refs": "Section 2.2 (p. 7)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 2.2 \u2014 Secondary Objectives (p. 7)]\n\n2.2 Secondary Objectives\n\nThe secondary objectives of this study are\nTo assess the dose-dependent improvement in behavior. Improved scores\non the Revised Neuropsychiatric Inventory (NPI-X) will indicate\nimprovement in these areas (see Attachment LZZT.4).\nTo assess the dose-dependent improvements in activities of daily living.\nImproved scores on the Disability Assessment for Dementia (DAD) will\nindicate improvement in these areas (see Attachment LZZT.5).\nTo assess the dose-dependent improvements in an extended assessment of\ncognition that integrates attention/concentration tasks. The Alzheimer\u2019s\nDisease Assessment Scale-14 item Cognitive Subscale, hereafter referred\nto as ADAS-Cog (14), will be used for this assessment (see Attachment\nLZZT.2).\nTo assess the treatment response as a function of Apo E genotype.",
+      "mapped": [
+        {
+          "section": "2.2",
+          "title": "Secondary Objectives",
+          "pages": [
+            7,
+            7
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Statistical methods",
+      "applicable": true,
+      "source_refs": "Section 4.3.3 (pp. 43\u201344)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.3.3 \u2014 Statistical Methodology (pp. 43\u201344)]\n\n4.3.3 Statistical Methodology\n\nThe primary method to be used for the primary efficacy variables described in Sections\n4.3.1 and 4.3.2 will be analysis of covariance (ANCOVA), except for CIBIC+ which is a\nscore that reflects change from baseline, so there is no corresponding baseline CIBIC+\nscore. Effects in the ANCOVA model will be the corresponding baseline score,\ninvestigator, and treatment. CIBIC+ will be analyzed by analysis of variance (ANOVA),\nwith effects in the model being investigator and treatment. Investigator-by-treatment\ninteraction will be tested in a full model prior to conducting the primary ANCOVA or\nANOVA (see description below).\nBecause 3 treatment groups are involved, the primary analysis will be the test for linear\ndose response in the ANCOVA and ANOVA models described in the preceding\nparagraph. The result is then a single p-value for each of ADAS-Cog and CIBIC+.\nAnalysis of the secondary efficacy variables will also be ANCOVA. Pairwise treatment\ncomparisons of the adjusted means for all efficacy variables will be conducted using a\nLSMEANS statement within the GLM procedure.\nInvestigator-by-treatment interaction will be tested in a full ANCOVA or ANOVA\nmodel, which takes the models described above, and adds the interaction term to the\nmodel. Interaction will be tested at \u03b1 = .10 level. When the interaction is significant at\nthis level, the data will be examined for each individual investigator to attempt to identify\nthe source of the significant interaction. When the interaction is not significant, this term\nwill be dropped from the model as described above, to test for investigator and treatment\nmain effects. By doing so, all ANCOVA and ANOVA models will be able to validly test\nfor treatment differences without weighting each investigator equally, which is what\noccurs when using Type III sums of squares (cell means model) with the interaction term\npresent in the model. This equal weighting of investigators can become a serious\nproblem when sample sizes are dramatically different between investigators.\nFor all ANOVA and ANCOVA models, data collected from investigators who enrolled\nfewer than 3 patients in any one treatment group will be combined prior to analysis. If\nthis combination still results in a treatment group having fewer than 3 patients in any one\ntreatment group, then this group of patients will be combined with the next fewest-\nenrolling investigator. In the event that there is a tie for fewest-enrolling investigator,\none of these will be chosen at random by a random-number generator.\nThe inherent assumption of normally distributed data will be evaluated by generating\noutput for the residuals from the full ANCOVA and ANOVA models, which include the\ninteraction term, and by testing for normality using the Shapiro-Wilk test from PROC\nUNIVARIATE. In the event that the data are predominantly nonnormally distributed,\nanalyses will also be conducted on the ranked data. This rank transformation will be\napplied by ranking all the data for a particular variable, across all investigators and\ntreatments, from lowest to highest. Integer ranks will be assigned starting at 1; mean\nranks will be assigned when ties occur.\nIn addition, the NPI-X will be analyzed in a manner similar to typical analyses of adverse\nevents. In this analysis, each behavior will be considered individually. This analysis is\nreferred to as \u201ctreatment-emergent signs and symptoms\u201d (TESS) analysis. For each\nbehavior, the patients will be dichotomized into 1 of 2 groups: those who experienced\nthe behavior for the first time postrandomization, or those who had the quotient between\nfrequency and severity increase relative to the baseline period defines one group. All\nother patients are in the second group. Treatments will be compared for overall\ndifferences by Cochran-Mantel-Haentzel (CMH) test referred to in SAS\u00ae as \u201crow mean\nscores differ,\u201d 2 degrees of freedom. The CMH correlation statistic (1 degree of freedom\ntest), will test for increasing efficacy with increasing dose (trend test).",
+      "mapped": [
+        {
+          "section": "4.3.3",
+          "title": "Statistical Methodology",
+          "pages": [
+            43,
+            44
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Data analysis general information",
+      "applicable": true,
+      "source_refs": "Section 4.1 (p. 41)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.1 \u2014 General Considerations (p. 41)]\n\n4.1 General Considerations\n\nIn general, all patients will be included in all analyses of efficacy if they have a baseline\nmeasurement and at least one postrandomization measurement. Refer to Section 3.9.1.2.\nfor a discussion of which specific efficacy data will be included in the primary analysis.\nIn the event that the doses of xanomeline TTS are changed after the study starts, the\nanalysis will be of three treatment groups (high dose, low dose, and placebo), even\nthough patients within the high dose treatment group, for example, may not all be at\nexactly the same dose. Also, if the dose is changed midway through the study, the mean\ndose within each group will be used in the dose response analysis described in Section\n4.3.3.\nAll analyses described below will be conducted using the most current production\nversion of SAS\u00ae available at the time of analysis.",
+      "mapped": [
+        {
+          "section": "4.1",
+          "title": "General Considerations",
+          "pages": [
+            41,
+            41
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "General definitions",
+      "applicable": true,
+      "source_refs": "Section 4.1 (p. 41)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.1 were already copied verbatim under Data analysis general information. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.1",
+          "title": "General Considerations",
+          "pages": [
+            41,
+            41
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Visit windows",
+      "applicable": true,
+      "source_refs": "Section 4.3.2 (pp. 42\u201343)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.3.2 \u2014 Times of Analyses (pp. 42\u201343)]\n\n4.3.2 Times of Analyses\n\nBaseline data will be collected at Visit 3.\nThe primary analysis of ADAS-Cog (11) and CIBIC+ will be the 24-week endpoint,\nwhich is defined for each patient and variable as the last measurement obtained\npostrandomization (prior to protocol defined reduction in dose).\nSimilar analyses at 24 weeks will be conducted for the secondary efficacy variables.\nAnalysis of patients who complete the 24-week study will also be conducted for all\nefficacy variables; this is referred to as a \u201ccompleter\u201d analysis.\nAdditionally, each of the efficacy variables will be analyzed at each time point both as\n\u201cactual cases,\u201d that is, analyzing the data collected at the various time points, and also as\na last-observation-carried-forward (LOCF). Note that the LOCF analysis at 24 weeks is\nthe same as the endpoint analysis described previously.\nSeveral additional analyses of NPI-X will be conducted. Data from this instrument will\nbe collected every 2 weeks, and represent not the condition of the patient at that moment\nin time, but rather the worst condition of the patient in the time period since the most\nrecent NPI-X administration. For this reason, the primary analysis of the NPI-X will be\nof the average of all postrandomization NPI-X subscores except for the one obtained at\nWeek 2. In the event of early discontinuations, those scores that correspond to the\ninterval between Weeks 2 to 24 will be averaged. The reason for excluding Week 2 data\nfrom this analysis is that patients could be confused about when a behavior actually stops\nafter randomization; the data obtained at Week 2 could be somewhat \u201ctainted.\u201d Also, by\nrequiring 2 weeks of therapy prior to use of the NPI-X data, the treatment difference\nshould be maximized by giving the drug 2 weeks to work, thereby increasing the\nstatistical power. Secondary analyses of the NPI-X will include the average of all\npostrandomization weeks, including measures obtained at Weeks 2 and 26.",
+      "mapped": [
+        {
+          "section": "4.3.2",
+          "title": "Times of Analyses",
+          "pages": [
+            42,
+            43
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Multiple assessments within visit windows",
+      "applicable": true,
+      "source_refs": "Section 4.3.2 (pp. 42\u201343)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.3.2 were already copied verbatim under Visit windows. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.3.2",
+          "title": "Times of Analyses",
+          "pages": [
+            42,
+            43
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Issues resolved in the analysis datasets",
+      "applicable": true,
+      "source_refs": "Section 4.3.1 (pp. 41\u201342)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.3.1 \u2014 Efficacy Variables to be Analyzed (pp. 41\u201342)]\n\n4.3.1 Efficacy Variables to be Analyzed\n\nEfficacy measures are described in Section 3.9.1.1. As stated in Section 3.9.1.2, the\nprimary outcome measures are the ADAS-Cog (11) and CIBIC+ instruments. Because\nboth of these variables must reach statistical significance, an adjustment to the nominal\np-values is necessary in order to maintain a .05 Type I error rate for this study. This\nadjustment is described in detail in Section 4.3.5.\nThe DAD will be analyzed with respect to the total score, as well as the subscores of\ninitiation, planning and organization, and effective performance. This variable is\nconsidered a secondary variable in the US, but is a third primary variable in Europe.\nThe NPI-X is a secondary variable. The primary assessment of this instrument will be\nfor the total score, not including the sleep, appetite, and euphoria domains. This total\nscore is computed by taking the product of the frequency and severity scores and\nsumming them up across the domains. Secondary variables derived from the NPI-X\ninclude evaluating each domain/behavior separately. Also, caregiver distress from the\nNPI-X will be analyzed.\nADAS-Cog (14) and each of the 14 individual components will also be analyzed. In\naddition, a subscore of the ADAS-Cog will be computed and analyzed, based on results\nfrom a previous large study of oral xanomeline. This subscore, referred to as ADAS-Cog\n(4), will be the sum of constructional praxis, orientation, spoken language ability, and\nword finding difficulty in spontaneous speech.\nAny computed total score will be treated as missing if more than 30% of the items are\nmissing or scored \u201cnot applicable\u201d. For example, when computing ADAS-Cog(11), if 4\nor more items are missing, then the total score will not be computed. When one or more\nitems are missing (but not more than 30%), the total score will be adjusted in order to\nmaintain the full range of the scale. For example, ADAS-Cog(11) is a 0-70 scale. If the\nfirst item, Word Recall (ranges from 0 to 10), is missing, then the remaining 10 items of\nthe ADAS-Cog(11) will be summed and multiplied by (70 / (70-10) ), or 7/6. This\ncomputation will occur for all totals and subtotals of ADAS-Cog and NPI-X. DAD is a\n40 item questionnaire where each question is scored as either \u201c0\u201d or \u201c1\u201d. The DAD total\nscore and component scores are reported as percentage of items that are scored \u201c1\u201d. So if\nitems of the DAD are \u201cnot applicable\u201d or missing, the percentage will be computed for\nonly those items that are scored. As an example, if two items are missing (leaving 38 that\nare scored), and there are 12 items scored as \u201c1\u201d, the rest as \u201c0\u201d, then the DAD score is\n12/38=.316.",
+      "mapped": [
+        {
+          "section": "4.3.1",
+          "title": "Efficacy Variables to be Analyzed",
+          "pages": [
+            41,
+            42
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Analysis sets",
+      "applicable": true,
+      "source_refs": "Section 3.10.2 (p. 39)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.10.2 \u2014 Qualifications for Analysis (p. 39)]\n\n3.10.2 Qualifications for Analysis\n\nAll patients who are enrolled in the study will be included in the efficacy analysis and the\nsafety analysis. Patients will not be excluded from the efficacy analysis for reasons such\nas non-compliance or ineligibility, except for the time period immediately preceding the\nefficacy assessment (see Section 3.9.1.2).",
+      "mapped": [
+        {
+          "section": "3.10.2",
+          "title": "Qualifications for Analysis",
+          "pages": [
+            39,
+            39
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Subgroups of interest",
+      "applicable": true,
+      "source_refs": "Section 4.5 (p. 47)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.5 \u2014 Subgroup Analyses (p. 47)]\n\n4.5 Subgroup Analyses\n\nThe effect of age, gender, origin, baseline disease severity as measured by MMSE, Apo\nE, and patient education level upon efficacy will be evaluated if sample sizes are\nsufficient to warrant such analyses. For example, if all patients are Caucasian, then there\nis no need to evaluate the co-factor origin. The ANCOVA and ANOVA models\ndescribed above will be supplemented with terms for the main effect and interaction with\ntreatment. Each co-factor will be analyzed in separate models. The test for treatment-by-\nsubgroup interaction will address whether the response to xanomeline, compared with\nplacebo, is different or consistent between levels of the co-factor.",
+      "mapped": [
+        {
+          "section": "4.5",
+          "title": "Subgroup Analyses",
+          "pages": [
+            47,
+            47
+          ],
+          "score": 0.18599
+        }
+      ]
+    },
+    {
+      "header": "Subject disposition, demographics and other baseline characteristics",
+      "applicable": true,
+      "source_refs": "Section 3.10 (pp. 38\u201339)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.10 \u2014 Patient Disposition Criteria (pp. 38\u201339)]\n\n3.10.1 Discontinuations\nParticipation in the study shall be terminated for any patient who is unable or unwilling\nto comply with the study protocol or who develops a serious adverse event.\nIn addition, patients may be discontinued for any of the following reasons:\n\u2022 In the opinion of the investigator, a significant adverse event occurs or the\nsafety of the patient is otherwise compromised.\n\u2022 The patient requests to be withdrawn from the study.\n\u2022 The physician in charge of the study or Lilly, for any reason stops the\npatient\u2019s participation in the study.\nIf a patient\u2019s participation terminates early, an early termination visit should be\nscheduled. Upon decision to discontinue a patient from the study, the patient\u2019s dose\nshould be titrated down by instructing the patient to immediately remove the 25-cm2\npatch. Patients should be instructed to continue to apply a 50-cm2 patch daily until the\nearly termination visit, at which time the drug will be discontinued. Physical exam, vital\nsigns, temperature, use of concomitant medications, chemistry/hematology/urinalysis\nlabs, xanomeline plasma sample, TTS acceptability survey, efficacy measures, adverse\nevents, and an ECG will be collected at the early termination visit.\nIn the event that a patient\u2019s participation or the study itself is terminated, the patient shall\nreturn all study drug(s) to the investigator.\n\n3.10.2 Qualifications for Analysis\nAll patients who are enrolled in the study will be included in the efficacy analysis and the\nsafety analysis. Patients will not be excluded from the efficacy analysis for reasons such\nas non-compliance or ineligibility, except for the time period immediately preceding the\nefficacy assessment (see Section 3.9.1.2).\n\n3.10.3 Study Extensions\nPatients who successfully complete the study will be eligible for participation in an open-\nlabel extension phase, where every patient will be treated with active agent. The patients\nwho elect to participate in the open-label extension phase will be titrated to their\nmaximally titrated dose. This open-label extension phase will continue until the time the\nproduct becomes marketed and is available to the public or until the project is\ndiscontinued by the sponsor. Patients may terminate at any time at their request.",
+      "mapped": [
+        {
+          "section": "3.10",
+          "title": "Patient Disposition Criteria",
+          "pages": [
+            38,
+            39
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Subject disposition",
+      "applicable": true,
+      "source_refs": "Section 3.10 (pp. 38\u201339)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 3.10 were already copied verbatim under Subject disposition, demographics and other baseline characteristics. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "3.10",
+          "title": "Patient Disposition Criteria",
+          "pages": [
+            38,
+            39
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Background and demographic characteristics",
+      "applicable": true,
+      "source_refs": "Section 4.2 (p. 41)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.2 \u2014 Demographics and Patient Characteristics Measured at Baseline (p. 41)]\n\n4.2 Demographics and Patient Characteristics Measured at Baseline\n\nBaseline\nAll measures (for example, age, gender, origin) obtained at either Visits 1, 2, or 3, prior\nto randomization, will be summarized by treatment group and across all treatment\ngroups. The groups will be compared by analysis of variance (ANOVA) for continuous\nvariables and by Pearson\u2019s chi-square test for categorical variables. Note that because\npatients are randomized to 1 of the 3 treatment groups, any statistically significant\ntreatment group differences are by definition a Type I error; however, the resulting p-\nvalues will be used as another descriptive statistic to help focus possible additional\nanalyses (for example, analysis of covariance, subset analyses) on those factors that are\nmost imbalanced (that is, that have the smallest p-values).",
+      "mapped": [
+        {
+          "section": "4.2",
+          "title": "Demographics and Patient Characteristics Measured at Baseline",
+          "pages": [
+            41,
+            41
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Medical history",
+      "applicable": true,
+      "source_refs": "Section 3.4.3 (pp. 23\u201324)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.4.3 \u2014 Disease Diagnostic Criteria (pp. 23\u201324)]\n\n3.4.3 Disease Diagnostic Criteria\n\nProbable AD will be defined clinically by NINCDS/ADRDA guidelines as follows:\nDiagnosis of probable AD as defined by National Institute of\nNeurological and Communicative Disorders and Stroke (NINCDS)\nand the Alzheimer\u2019s Disease and Related Disorders Association\n(ADRDA) guidelines.\nMild to moderate severity of AD will be defined by the Mini-Mental\nState Exam as follows:\nMini-Mental State Examination (MMSE) score of 10 to 23.\nThe absence of other causes of dementia will be performed by clinical\nopinion and by the following:\nHachinski Ischemic Scale score of \u22644.\nCNS imaging (CT scan or MRI of brain) compatible with AD\nwithin past 1 year (see Section 3.4.2.1).",
+      "mapped": [
+        {
+          "section": "3.4.3",
+          "title": "Disease Diagnostic Criteria",
+          "pages": [
+            23,
+            24
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Treatments (study treatment, rescue medication, concomitant therapies, compliance)",
+      "applicable": true,
+      "source_refs": "Section 3.10.3.1 (p. 39)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.10.3.1 \u2014 Compliance (p. 39)]\n\n3.10.3.1 Compliance\n\nBecause patients enrolled in this study will be outpatients, the knowledge that patients\nhave taken the medication as prescribed will be assured in the following ways:\na)\nInvestigators will attempt to select those patients and caregivers who\nhave been judged to be compliant.\nb)\nStudy medication including unused, partially used, and empty patch\ncontainers will be returned at each clinical visit so that the remaining\nmedication can be counted by authorized investigator staff (nurse,\npharmacist, or physician). The number of patches remaining will be\nrecorded on the CRF.\nc) Following randomization at Visit 3, patients will be instructed to call\nthe site if they have difficulty with application or wearing of patches. If\ndaily doses are reduced, improperly administered, or if a patch becomes\ndetached and requires application of a new patch on three or more days\nin any 30-day period, the CRO research physician will be notified.\nIf the daily dose is reduced or improperly administered in the 24 hours prior to any\nscheduled clinic visit, the visit should be rescheduled (except for early termination and\nretrieval visits).",
+      "mapped": [
+        {
+          "section": "3.10.3.1",
+          "title": "Compliance",
+          "pages": [
+            39,
+            39
+          ],
+          "score": 0.5775
+        }
+      ]
+    },
+    {
+      "header": "Exposure to study treatment compliance time at risk for AE",
+      "applicable": true,
+      "source_refs": "Section 3.10.3.1 (p. 39)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 3.10.3.1 were already copied verbatim under Treatments (study treatment, rescue medication, concomitant therapies, compliance). See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "3.10.3.1",
+          "title": "Compliance",
+          "pages": [
+            39,
+            39
+          ],
+          "score": 0.5775
+        }
+      ]
+    },
+    {
+      "header": "Prior, concomitant and post therapies",
+      "applicable": true,
+      "source_refs": "Section 3.8 (pp. 26\u201327)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.8 \u2014 Concomitant Therapy (pp. 26\u201327)]\n\n3.8 Concomitant Therapy\n\nIntermittent use of chloral hydrate, zolpidem, or lorazepam is permitted during this\nclinical trial as indicated for agitation or sleep. If medication is required for agitation for\na period exceeding 1 week, a review of the patient\u2019s status should be made in\nconsultation with the CRO research physician. Caregivers and patients should be\nreminded that these medications should not be taken within 24 hours of a clinic visit\n(including the enrollment visit), and administration of efficacy measures should be\ndeferred if the patient has been treated with these medications within the previous 24\nhours.\nIf an antihistamine is required during the study, Claritin\u00ae (loratadine) or Allegra\u00ae\n(fexofenadine hydrochloride) are the preferred agents, but should not be taken within 24\nhours of a clinic visit. Intermittent use (per package insert) of antitussives (containing\nantihistamines or codeine) and select narcotic analgesics (acetaminophen with\noxycodone, acetaminophen with codeine) are permitted during the trial. Caregivers and\npatients should be reminded that antihistamines and narcotics should not be taken within\n3 days of a clinic efficacy visit (including enrollment visit). If an H2 blocker is required\nduring the study, Axid\u00ae (nizatidine) will be permitted on a case-by-case basis by the\nCRO medical monitor. For prostatic hypertrophy, small doses (2 mg per day) of Hytrin\u00ae\n(terazosin) or Cardura\u00ae (doxazosin) will be permitted on a case-by-case basis. Please\nconsult the medical monitor. The calcium channel blockers Cardene\u00ae (nicardipine),\nNorvasc\u00ae (amlodipine), and DynaCirc\u00ae (isradipine) are allowed during the study. If a\npatient has been treated with any medication within disallowed time periods prior to the\nclinic visit, efficacy measures should be deferred.\nOther classes of medications not stated in Exclusion Criteria, Section 3.4.2.2, will be\npermitted. Patients who require treatment with an excluded medication (Section 3.4.2.2)\nwill be discontinued from the study following consultation with the CRO research\nphysician.",
+      "mapped": [
+        {
+          "section": "3.8",
+          "title": "Concomitant Therapy",
+          "pages": [
+            26,
+            27
+          ],
+          "score": 0.099939
+        }
+      ]
+    },
+    {
+      "header": "Analysis of the primary objective",
+      "applicable": true,
+      "source_refs": "Section 2.1 (p. 7)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 2.1 were already copied verbatim under Primary objective(s). See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "2.1",
+          "title": "Primary Objectives",
+          "pages": [
+            7,
+            7
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Analysis of the key secondary objective",
+      "applicable": true,
+      "source_refs": "Section 2.2 (p. 7)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 2.2 were already copied verbatim under Secondary objective(s). See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "2.2",
+          "title": "Secondary Objectives",
+          "pages": [
+            7,
+            7
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Analysis of secondary objectives",
+      "applicable": true,
+      "source_refs": "Section 4.3.3 (pp. 43\u201344)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.3.3 were already copied verbatim under Statistical methods. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.3.3",
+          "title": "Statistical Methodology",
+          "pages": [
+            43,
+            44
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Secondary endpoint",
+      "applicable": true,
+      "source_refs": "Section 4.3.1 (pp. 41\u201342)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.3.1 were already copied verbatim under Issues resolved in the analysis datasets. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.3.1",
+          "title": "Efficacy Variables to be Analyzed",
+          "pages": [
+            41,
+            42
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Statistical hypothesis, model, and method of analysis",
+      "applicable": true,
+      "source_refs": "Section 4.3.4 (pp. 44\u201345)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.3.4 \u2014 One-sided Justification (pp. 44\u201345)]\n\n4.3.4 One-sided Justification\n\nAll comparisons between xanomeline and placebo with respect to efficacy variables\nshould be one-sided. The justification for this follows.\nThe statistical hypothesis that is tested needs to be consistent with the ultimate data-based\ndecision that is reached. When conducting placebo-controlled trials, it is imperative that\nthe drug be demonstrated to be superior in efficacy to placebo, since equivalent or worse\nefficacy than placebo will preclude approvability. Consequently, a one-sided test for\nefficacy is required.\nThe null hypothesis is that the drug is equal or worse than placebo. The alternative\nhypothesis is that the drug has greater efficacy than placebo. A Type I error occurs only\nwhen it is concluded that a study drug is effective when in fact it is not. This can occur\nin only one tail of the distribution of the treatment difference. Further details of the\narguments for one-sided tests in placebo-controlled trials are available in statistical\npublications (Fisher 1991; Koch 1991; Overall 1991; and Peace 1991).\nThe argument for one-sided tests does not necessarily transfer to safety measures, in\ngeneral, because one can accept a certain level of toxicity in the presence of strong\nefficacy. That is, safety is evaluated as part of a benefit/risk ratio.\nNote that this justification is similar to that used by regulatory agencies worldwide that\nroutinely require one-sided tests for toxicological oncogenicity studies. In that case, the\ninterest is not in whether a drug seems to lessen the occurrence of cancer; the interest is\nin only one tail of the distribution, namely whether the drug causes cancer to a greater\nextent than the control.\nDifferent regulatory agencies require different type I error rates. Treatment differences\nthat are significant at the .025 \u03b1-level will be declared to be \u201cstatistically significant.\u201d\nWhen a computed p-value falls between .025 and .05, the differences will be described as\n\u201cmarginally statistically significant.\u201d This approach satisfies regulatory agencies who\nhave accepted a one-sided test at the .05 level, and other regulatory agencies who have\nrequested a two-sided test at the .05 level, or equivalently, a one-sided test at the .025\nlevel. In order to facilitate the review of the final study report, two-sided p-values will be\npresented in addition to the one-sided p-values.",
+      "mapped": [
+        {
+          "section": "4.3.4",
+          "title": "One-sided Justification",
+          "pages": [
+            44,
+            45
+          ],
+          "score": 0.139508
+        }
+      ]
+    },
+    {
+      "header": "Safety Analyses",
+      "applicable": true,
+      "source_refs": "Section 4.4 (pp. 46\u201347)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.4 \u2014 Safety Analyses (pp. 46\u201347)]\n\n4.4 Safety Analyses\n\nAlthough safety data is collected at the 24 week visit for retrieved dropouts, these data\nwill not be included in the primary analysis of safety.\nPearson\u2019s chi-square test will be used to analyze 3 reasons for study discontinuation\n(protocol completed, lack of efficacy, and adverse event), the incidence of abnormal\n(high or low) laboratory measures during the postrandomization phase, and the incidence\nof treatment-emergent adverse events. The analysis of laboratory data is conducted by\ncomparing the measures to the normal reference ranges (based on a large Lilly database),\nand counting patients in the numerator if they ever had a high (low) value during the\npostrandomization phase.\nAdditionally, for the continuous laboratory tests, an analysis of change from baseline to\nendpoint will be conducted using the same ANOVA model described for the efficacy\nmeasures in Section 4.3. Because several laboratory analytes are known to be non-\nnormally distributed (skewed right), these ANOVAs will be conducted on the ranks.\nSeveral outcome measures will be extracted and analyzed from the Ambulatory ECG\ntapes, including number of pauses, QT interval, and AV block (first, second, or third\ndegree). The primary consideration will be the frequency of pauses. The number of\npauses greater than or equal to 2, 3, 4, 5 and 6 seconds will be tabulated. Primary\nanalysis will focus on the number of pauses greater than or equal to 3 seconds. Due to\npossible outliers, these data will be analyzed as the laboratory data, by ANOVA on the\nranks.\nTreatment-emergent adverse events (also referred to as treatment-emergent signs and\nsymptoms, or TESS) are defined as any event reported during the postrandomization\nperiod (Weeks 0 - 26) that is worse in severity than during the baseline period, or one that\noccurs for the first time during the postrandomization period.",
+      "mapped": [
+        {
+          "section": "4.4",
+          "title": "Safety Analyses",
+          "pages": [
+            46,
+            47
+          ],
+          "score": 0.8925
+        }
+      ]
+    },
+    {
+      "header": "Treatment exposure",
+      "applicable": true,
+      "source_refs": "Section 3.10.3 (p. 39)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.10.3 \u2014 Study Extensions (p. 39)]\n\n3.10.3 Study Extensions\n\nPatients who successfully complete the study will be eligible for participation in an open-\nlabel extension phase, where every patient will be treated with active agent. The patients\nwho elect to participate in the open-label extension phase will be titrated to their\nmaximally titrated dose. This open-label extension phase will continue until the time the\nproduct becomes marketed and is available to the public or until the project is\ndiscontinued by the sponsor. Patients may terminate at any time at their request.",
+      "mapped": [
+        {
+          "section": "3.10.3",
+          "title": "Study Extensions",
+          "pages": [
+            39,
+            39
+          ],
+          "score": 0.085703
+        }
+      ]
+    },
+    {
+      "header": "Adverse events (AEs) Deaths",
+      "applicable": true,
+      "source_refs": "Section 3.9.3.2.1 (pp. 30\u201331)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.9.3.2.1 \u2014 Adverse Event Reporting Requirements (pp. 30\u201331)]\n\n3.9.3.2.1 Adverse Event Reporting Requirements\n\nAll adverse events must be reported to CRO via case report form.\nStudy site personnel must report to CRO immediately, by telephone, any serious adverse\nevent (see Section 3.9.3.2.2 below), or if the investigator unblinds a patient\u2019s treatment\ngroup assignment because of an adverse event or for any other reason.\nIf a patient\u2019s dosage is reduced or if a patient is discontinued from the study because of\nany significant laboratory abnormality, inadequate response to treatment, or any other\nreason, the circumstances and data leading to any such dosage reduction or\ndiscontinuation must be reported and clearly documented by study site personnel on the\nclinical report form.\nAn event that may be considered an unanticipated benefit to the patient (for example,\nsleeping longer) should be reported to CRO as an adverse event on the clinical report\nform. \u201cUnanticipated benefit\u201d is a COSTART classification term. In cases where the\ninvestigator notices an unanticipated benefit to the patient, study site personnel should\nenter the actual term such as \u201csleeping longer,\u201d and code \u201cunanticipated benefit\u201d in the\nclinical report form adverse event section.\nSolicited adverse events from the skin rash questionnaire (see Section 3.9.3.4) should be\nreported on the questionnaire only and not also on the adverse event clinical report form",
+      "mapped": [
+        {
+          "section": "3.9.3.2.1",
+          "title": "Adverse Event Reporting Requirements",
+          "pages": [
+            30,
+            31
+          ],
+          "score": 0.135182
+        }
+      ]
+    },
+    {
+      "header": "Laboratory data",
+      "applicable": true,
+      "source_refs": "Section 3.9.3.3 (pp. 31\u201333)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.9.3.3 \u2014 Clinical Laboratory Tests (pp. 31\u201333)]\n\n3.9.3.3 Clinical Laboratory Tests\n\nTable LZZT.1 lists the clinical laboratory tests that will be performed at Visit 1.\nTable LZZT.1.\nLaboratory Tests Performed at Admission (Visit 1)\nHematology:\nClinical Chemistry -\nHemoglobin\nSerum Concentrations of:\nHematocrit\nSodium\nErythrocyte count (RBC)\nPotassium\nMean cell volume (MCV)\nBicarbonate\nMean cell hemoglobin (MCH)\nChloride\nMean cell hemoglobin concentration (MCHC)\nTotal bilirubin\nLeukocytes (WBC)\nAlkaline phosphatase (ALP)\nNeutrophils, segmented\nGamma-glutamyl transferase (GGT)\nNeutrophils, juvenile (bands)\nAlanine transaminase (ALT/SGPT)\nLymphocytes\nAspartate transaminase (AST/SGOT)\nMonocytes\nBlood urea nitrogen (BUN)\nEosinophils\nSerum creatinine\nBasophils\nUric acid\nPlatelet\nPhosphorus\nCell morphology\nCalcium\nGlucose, nonfasting\nUrinalysis:\nTotal protein\nColor\nAlbumin\nSpecific gravity\nCholesterol\npH\nCreatine kinase (CK)\nProtein\nGlucose\nThyroid Function Test (Visit 1 only):\nKetones\nFree thyroid index\nBilirubin\nT3 Uptake\nUrobilinogen\nT4\nBlood\nThyroid-stimulating hormone (TSH)\nNitrite\nMicroscopic examination of sediment\nOther Tests (Visit 1 only):\nFolate\nVitamin B12\nSyphilis screening\nHemoglobin A1C (IDDM patients only)\nLaboratory values that fall outside a clinically accepted reference range or values that\ndiffer significantly from previous values must be evaluated and commented on by the\ninvestigator by marking CS (for clinically significant) or NCS (for not clinically\nsignificant) next to the values. Any clinically significant laboratory values that are\noutside a clinically acceptable range or differ importantly from a previous value should\nbe further commented on in the clinical report form comments page.\nHematology, and clinical chemistry will also be performed at Visits 4, 5, 7, 8, 9, 10, 11,\n12, and 13. Patients that experience a rash and/or eosinophilia may have additional\nhematology samples obtained as described in 3.9.3.4 (Other Safety Measures).\nUrinalysis will also be performed at Visits 4, 9, and 12. The following criteria have been\ndeveloped to monitor hepatic function.\n\u2022 Patients with ALT/SGPT levels >120 IU will be retested weekly.\n\u2022 Patients with ALT/SGPT values >400 IU, or alternatively, an elevated\nALT/SGPT accompanied by GGT and/or ALP values >500 IU will be\nretested within 2 days. The sponsor\u2019s clinical research administrator or\nclinical research physician is to be notified. If the retest value does not\ndecrease by at least 10%, the study drug will be discontinued; additional\nlaboratory tests will be performed until levels return to normal. If the\nretest value does decrease by 10% or more, the study drug may be\ncontinued with monitoring at 3 day intervals until ALT/SGPT values\ndecrease to <400 IU or GGT and/or ALP values decrease to <500 IU.\n\n[[SAP_TABLE]]{\"caption\": \"Table LZZT.1. Laboratory Tests Performed at Admission (Visit 1)\", \"rows\": [[\"Hematology / Category\", \"Clinical Chemistry / Other\"], [\"Hematology:\", \"\"], [\"Clinical Chemistry -\", \"Hemoglobin\"], [\"Serum Concentrations of:\", \"\"], [\"Hematocrit\", \"Sodium\"], [\"Erythrocyte count (RBC)\", \"Potassium\"], [\"Mean cell volume (MCV)\", \"Bicarbonate\"], [\"Mean cell hemoglobin (MCH)\", \"Chloride\"], [\"Mean cell hemoglobin concentration (MCHC)\", \"Total bilirubin\"], [\"Leukocytes (WBC)\", \"Alkaline phosphatase (ALP)\"], [\"Neutrophils, segmented\", \"Gamma-glutamyl transferase (GGT)\"], [\"Neutrophils, juvenile (bands)\", \"Alanine transaminase (ALT/SGPT)\"], [\"Lymphocytes\", \"Aspartate transaminase (AST/SGOT)\"], [\"Monocytes\", \"Blood urea nitrogen (BUN)\"], [\"Eosinophils\", \"Serum creatinine\"], [\"Basophils\", \"Uric acid\"], [\"Platelet\", \"Phosphorus\"], [\"Cell morphology\", \"Calcium\"], [\"Glucose, nonfasting\", \"\"], [\"Urinalysis:\", \"Total protein\"], [\"Color\", \"Albumin\"], [\"Specific gravity\", \"Cholesterol\"], [\"pH\", \"Creatine kinase (CK)\"], [\"Protein\", \"Glucose\"], [\"Thyroid Function Test (Visit 1 only):\", \"\"], [\"Ketones\", \"Free thyroid index\"], [\"Bilirubin\", \"T3 Uptake\"], [\"Urobilinogen\", \"T4\"], [\"Blood\", \"Thyroid-stimulating hormone (TSH)\"], [\"Nitrite\", \"Microscopic examination of sediment\"], [\"Other Tests (Visit 1 only):\", \"\"], [\"Folate\", \"Vitamin B12\"], [\"Syphilis screening\", \"Hemoglobin A1C (IDDM patients only)\"]]}[[/SAP_TABLE]]",
+      "mapped": [
+        {
+          "section": "3.9.3.3",
+          "title": "Clinical Laboratory Tests",
+          "pages": [
+            31,
+            33
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "ECG and echocardiographic data",
+      "applicable": true,
+      "source_refs": "Section 3.9.3.4.2 (p. 35)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.9.3.4.2 \u2014 Cardiovascular Safety Measures (p. 35)]\n\n3.9.3.4.2 Cardiovascular Safety Measures\n\nCardiovascular status will be assessed during the trial with the following measures:\n\u2022 All patients will be screened by obtaining a 12-lead ECG, and will have\nrepeat ECGs performed at Visits 4, 5, 7, 8, 9, 10, 11, 12, 13, and early\ntermination (ET) (see Schedule of Events, Attachment LZZT.1).\n\u2022 All patients will undergo a 24-hour Ambulatory ECG at Visit 2 (prior to\nthe initiation of study medication). Although every effort will be made to\nobtain the entire 24-hour ambulatory ECG recording, this may not always\nbe feasible because of patient behavior or technical difficulties. The\nminimal recording period for an ambulatory ECG to be considered\ninterpretable will be 8 hours, of which at least 3 hours must be sleep.\n\u2022 The incidence of syncope, defined as an observed loss of consciousness\nand muscle tone not attributable to transient ischemic attack or to seizure,\nwill be closely monitored. Caregivers will be instructed to report any\ninstance of syncopal episodes to the investigator within 24 hours. The\ninvestigator should immediately report such events to the CRO research\nphysician. The CRO research physician will make a clinical assessment\nof each episode, and with the investigator determine if continuation of\ntherapy is appropriate. These findings will be reported to the Lilly\nresearch physician immediately.",
+      "mapped": [
+        {
+          "section": "3.9.3.4.2",
+          "title": "Cardiovascular Safety Measures",
+          "pages": [
+            35,
+            35
+          ],
+          "score": 0.109036
+        }
+      ]
+    },
+    {
+      "header": "Vital signs",
+      "applicable": true,
+      "source_refs": "Section 3.9.3.4.1 (pp. 34\u201335)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.9.3.4.1 \u2014 Vital Sign Determination (pp. 34\u201335)]\n\n3.9.3.4.1 Vital Sign Determination\n\nPatient should lie supine quietly for at least 5 minutes prior to vital signs measurement.\nBlood pressure should be measured in the dominant arm with a standardized mercury\nmanometer according to the American Heart Association standard recommendations.\nDiastolic blood pressure will be measured as the point of disappearance of the Korotkoff\nsounds (phase V). Heart rate will be measured by auscultation. Patient should then stand\nup. Blood pressure should again be measured in the dominant arm and heart rate should\nbe measured after approximately 1 and 3 minutes.\nAn automated blood pressure cuff may be used in place of a mercury manometer if it is\nregularly (at least monthly) standardized against a mercury manometer.",
+      "mapped": [
+        {
+          "section": "3.9.3.4.1",
+          "title": "Vital Sign Determination",
+          "pages": [
+            34,
+            35
+          ],
+          "score": 0.243991
+        }
+      ]
+    },
+    {
+      "header": "Ophthalmology Examination",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "Neurophysiological Examination",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "questionnaire",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "Neurologic examination questionnaire",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "Acceptability and palatability questionnaire",
+      "applicable": true,
+      "source_refs": "Section A.LZZT.9 (pp. 95\u201397)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section A.LZZT.9 \u2014 TTS Acceptability Survey (pp. 95\u201397)]\n\nA.LZZT.9 TTS Acceptability Survey\n\nBlank header\nProtocol Attachment LZZT.9\nTTS Acceptability Survey\nBlank header\nProtocol Attachment LZZT.9\nTTS Acceptability Survey\nACCEPTABILITY:\nCAREGIVER\u2019S RESPONSE ABOUT THE PATCH\nINFORMATION NOT OBTAINED\nThe following questions are intended to be answered by the caregiver and to address the\npatch\u2019s design and wearability. Focus on the act of wearing and removing the\ntransdermal patch. On each scale below, circle one number (do not circle on the scale\nbetween numbers) that best describes your feelings about the patch:\n1. The appearance of the patch while being worn is acceptable:\nStrongly\nDisagree\nNeutral\nStrongly\nAgree\n2. The size of the patch is acceptable:\nStrongly\nDisagree\nNeutral\nStrongly\nAgree\n3. The patches were durable (eg, did not discolor, tear) while being worn:\nStrongly\nDisagree\nNeutral\nStrongly\nAgree\nBlank header\nACCEPTABILITY:\nCAREGIVER\u2019S RESPONSE ABOUT THE PATCH\nINFORMATION NOT OBTAINED\nBased on the experience of applying and wearing this patch, if the patient was\nprescribed a drug for Alzheimer\u2019s disease and was given the choice of this patch or an\noral pill given twice daily (assume that both formulations are equally effective), would\nyou (the caregiver):\nInsist that the patient receive an oral pill\nPrefer that the patient receive an oral pill\nHave no preference (neutral) for an oral or patch formulation\nPrefer that the patient receive a patch\nInsist that the patient receive a patch",
+      "mapped": [
+        {
+          "section": "A.LZZT.9",
+          "title": "TTS Acceptability Survey",
+          "pages": [
+            95,
+            97
+          ],
+          "score": 0.123307
+        }
+      ]
+    },
+    {
+      "header": "Pharmacokinetic endpoints",
+      "applicable": true,
+      "source_refs": "Section 4.8 (p. 48)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.8 \u2014 Pharmacokinetic/Pharmacodynamic Analyses (p. 48)]\n\n4.8 Pharmacokinetic/Pharmacodynamic Analyses\n\nPlasma concentrations of xanomeline will be determined from samples obtained at\nselected visits (Section 3.9.2). The plasma concentration data for xanomeline, dosing\ninformation, and patient characteristics such as weight, gender and origin will be pooled\nand analyzed using a population pharmacokinetic analysis approach (for example,\nNONMEM). This approach preserves the individual pharmacokinetic differences\nthrough structural and statistical models. The population pharmacokinetic parameters\nthrough the structural model, and the interindividual and random residual variability\nthrough the components of the statistical models will be estimated. An attempt will also\nbe made to correlate plasma concentrations with efficacy and safety data by means of\npopulation pharmacokinetic/pharmacodynamic modeling.",
+      "mapped": [
+        {
+          "section": "4.8",
+          "title": "Pharmacokinetic/Pharmacodynamic Analyses",
+          "pages": [
+            48,
+            48
+          ],
+          "score": 0.84
+        }
+      ]
+    },
+    {
+      "header": "Accumulation ratio",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "Age and weight dependency",
+      "applicable": true,
+      "source_refs": "Section 4.8 (p. 48)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.8 were already copied verbatim under Pharmacokinetic endpoints. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.8",
+          "title": "Pharmacokinetic/Pharmacodynamic Analyses",
+          "pages": [
+            48,
+            48
+          ],
+          "score": 0.155018
+        }
+      ]
+    },
+    {
+      "header": "Comparison of dosing methods",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "PD and PK PD analyses",
+      "applicable": true,
+      "source_refs": "Section 4.8 (p. 48)",
+      "quotes": [],
+      "summary": "Cross-reference to protocol text already included elsewhere.",
+      "protocol_text": "[[CROSS_REF]]Protocol Section(s) 4.8 were already copied verbatim under Pharmacokinetic endpoints. See that section to avoid duplicate content.",
+      "mapped": [
+        {
+          "section": "4.8",
+          "title": "Pharmacokinetic/Pharmacodynamic Analyses",
+          "pages": [
+            48,
+            48
+          ],
+          "score": 0.197232
+        }
+      ]
+    },
+    {
+      "header": "Subject-reported outcomes",
+      "applicable": false,
+      "source_refs": "Not Applicable",
+      "quotes": [],
+      "summary": "Not Applicable",
+      "protocol_text": "",
+      "mapped": []
+    },
+    {
+      "header": "Interim analysis",
+      "applicable": true,
+      "source_refs": "Section 4.6 (p. 47); Section 4.7 (pp. 47\u201348)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 4.6 \u2014 Interim Efficacy Analyses (p. 47)]\n\n4.6 Interim Efficacy Analyses\n\nTwo interim efficacy analyses are planned. The first interim analysis will occur when\napproximately 50% of the patients have completed 8 weeks; the second interim analysis\nis to be conducted when approximately 50% of the patients have completed 24 weeks of\nthe study. The purpose of these interim analyses is to provide a rationale for the\ninitiation of subsequent studies of xanomeline TTS, or if the outcome is negative to stop\ndevelopment of xanomeline TTS. The method developed by Enas and Offen (1993) will\nbe used as a guideline as to whether or not to stop one treatment arm, or the study, to\ndeclare ineffectiveness. The outcome of the interim analyses will not affect in any way\nthe conduct, results, or analysis of the current study, unless the results are so negative\nthat they lead to a decision to terminate further development of xanomeline TTS in AD.\nHence, adjustments to final computed p-values are not appropriate.\nPlanned interim analyses, and any unplanned interim analyses, will be conducted under\nthe auspices of the data monitoring board assigned to this study. Only the data\nmonitoring board is authorized to review completely unblinded interim efficacy and\nsafety analyses and, if necessary, to disseminate those results. The data monitoring board\nwill disseminate interim results only if absolutely necessary. Any such dissemination\nwill be documented and described in the final study report. Study sites will not receive\ninformation about interim results unless they need to know for the safety of their patients.\n\n[Protocol Section 4.7 \u2014 Interim Safety Analyses (pp. 47\u201348)]\n\n4.7 Interim Safety Analyses\n\nAn analysis of the cardiovascular safety monitoring (see section 3.9.4) will be performed\nwhen approximately 25 patients from each treatment arm have completed at least 2\nweeks at the treatment arms\u2019 respective full dosage (Visit 5). If necessary, this analysis\nwill be repeated every 25 patients per arm. This analysis will be conducted under the\nauspices of the DSMB. This board membership will be composed of 3 external\ncardiologists who will be the voting members of the board, a Lilly cardiologist, a Lilly\nstatistician, and the Lilly research physician in charge of the study. Only the DSMB is\nauthorized to review completely unblinded cardiovascular safety analyses and, if\nnecessary, to disseminate those results. The outcome of the cardiovascular safety\nanalyses will determine the need for further Ambulatory ECGs.",
+      "mapped": [
+        {
+          "section": "4.6",
+          "title": "Interim Efficacy Analyses",
+          "pages": [
+            47,
+            47
+          ],
+          "score": 0.84
+        },
+        {
+          "section": "4.7",
+          "title": "Interim Safety Analyses",
+          "pages": [
+            47,
+            48
+          ],
+          "score": 0.8316
+        }
+      ]
+    },
+    {
+      "header": "Sample size calculation",
+      "applicable": true,
+      "source_refs": "Section 3.4.4 (p. 24)",
+      "quotes": [],
+      "summary": "Full protocol section text copied verbatim (including subsections).",
+      "protocol_text": "[Protocol Section 3.4.4 \u2014 Sample Size (p. 24)]\n\n3.4.4 Sample Size\n\nApproximately 100 patients will be randomized to each of the 3 treatment groups.\nPrevious experience with the oral formulation of xanomeline suggests that this sample\nsize has 90% power to detect a 3.0 mean treatment difference in ADAS-Cog (p<.05, two-\nsided), based on a standard deviation of 6.5. Furthermore, this sample size has 80%\npower to detect a 0.36 mean treatment difference in CIBIC+ (p<.05, two-sided), based on\na standard deviation of 0.9.",
+      "mapped": [
+        {
+          "section": "3.4.4",
+          "title": "Sample Size",
+          "pages": [
+            24,
+            24
+          ],
+          "score": 0.5775
+        }
+      ]
+    }
+  ]
+}
